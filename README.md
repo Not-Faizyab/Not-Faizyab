@@ -43,7 +43,7 @@ The best earlier lower bound is exact up to k = 19 and too small from k = 20 on.
 
 ## Projects
 
-- **Arbor:** a chess engine written from scratch in C++20, with its own search, neural network and trainer. Rated about 3000 in bullet and blitz as a [Lichess bot](https://lichess.org/@/ArborEngine), as of 24 December 2026.
+- **[Arbor](https://github.com/Not-Faizyab/arbor):** a chess engine written from scratch in C++20, with its own search, neural network and trainer. Rated about 3000 in bullet and blitz as a [Lichess bot](https://lichess.org/@/ArborEngine), as of 24 December 2026.
 - **[Project Scriptorium](https://github.com/Not-Faizyab/scriptorium):** searchable first-pass transcriptions of 1,365 scans of South Asian and Islamicate manuscripts and early prints from five research libraries. [Live archive](https://project-scriptorium.netlify.app/)
 - **Basalt:** linked Markdown notes with a graph view and infinite canvas (inspired by Obsidian), for the [web](https://github.com/Not-Faizyab/Basalt-Web) and [Windows](https://github.com/Not-Faizyab/Basalt-Desktop).
 - **[Rover](https://github.com/Not-Faizyab/Rover):** ESP32-CAM rover firmware with live video, driven from a browser.
