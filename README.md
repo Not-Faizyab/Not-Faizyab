@@ -26,7 +26,7 @@ The best earlier lower bound is exact up to k = 19 and too small from k = 20 on.
 
 ## Records
 
-- **[Sorting networks](https://github.com/Not-Faizyab/sorting-network-records):** 34 inputs in 15 layers with 211 comparators. The previous best at that depth was 213. Accepted for the next version of [Bert Dobbelaere's list](https://bertdobbelaere.github.io/sorting_networks.html).
+- **[Sorting networks](https://github.com/Not-Faizyab/sorting-network-records):** 34 inputs in 15 layers with 211 comparators. The previous best at that depth was 213. Accepted in [Bert Dobbelaere's list](https://bertdobbelaere.github.io/sorting_networks_extended.html#N34L211D15).
 - **[Heilbronn triangle problem](https://math.tejstead.com/heilbronn):** more than 30 of the best known point sets in the square, triangle, circle and convex regions, as of 24 December 2026.
 
 ## SAT and MaxSAT solvers
