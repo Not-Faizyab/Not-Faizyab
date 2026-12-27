@@ -32,7 +32,7 @@ The best earlier lower bound is exact up to k = 19 and too small from k = 20 on.
 ## SAT and MaxSAT solvers
 
 - **[Aperture](https://github.com/YamSln/Aperture):** [merged a fix](https://github.com/YamSln/Aperture/pull/1) to how its CaDiCaL backend handles forced polarity, plus a clause limit for light preprocessing. Aperture ranked first in every weighted anytime track of the MaxSAT Evaluation 2026, before this change.
-- **[GlassMax](https://github.com/Not-Faizyab/GlassMax):** my own MaxSAT solver in C++20, built on CaDiCaL's internals. On 51 weighted MaxSAT Evaluation 2026 instances kept out of development, [version 4.7](https://github.com/Not-Faizyab/GlassMax/releases/tag/v4.7) raised its mean 60-second score from 0.806 to 0.842.
+- **[GlassMax](https://github.com/Not-Faizyab/GlassMax):** my own MaxSAT solver in C++20, built on CaDiCaL's internals. It [scores 0.842 out of 1](https://github.com/Not-Faizyab/GlassMax/releases/tag/v4.7) on average with 60 seconds per instance, on 51 weighted MaxSAT Evaluation 2026 instances kept out of development.
 - **[How renaming variables changes a SAT solver's search](https://github.com/Not-Faizyab/CDCL-Trajectory-Sensitivity):** swapping two variable names in one formula moved MiniSat anywhere from 2,845 to 62,320 decisions, a 21.9× spread over 100 swaps. In one case the split traces back to tie-breaking between equally active variables. The paper received feedback from Armin Biere (CaDiCaL, Kissat) and Alexander Nadel (NVIDIA).
 
 ## Security
