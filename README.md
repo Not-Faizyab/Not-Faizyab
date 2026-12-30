@@ -2,6 +2,8 @@
 
 I prove theorems, work on SAT and MaxSAT solvers, and build systems and security tools in Rust, C++ and Python.
 
+**[See my website](https://not-faizyab.github.io/)**
+
 [Proofs](#proofs) · [Records](#records) · [Solvers](#sat-and-maxsat-solvers) · [Security](#security) · [Projects](#projects) · [ORCID](https://orcid.org/0009-0002-6448-8132) · [Email](mailto:notfaizyab@gmail.com)
 
 ## Proofs
